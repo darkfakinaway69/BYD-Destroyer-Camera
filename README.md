@@ -2,8 +2,6 @@
 
 A camera app for BYD head units (DiLink 3.0, Android 10), based on Google Pixel Camera 7.6. It uses the car's dashcam and appears as **Camera** on the head unit.
 
-Package: `com.gil.byd.destroyer.camera`
-
 ![Screens](docs/screens.png)
 
 ## Features
@@ -20,7 +18,7 @@ Package: `com.gil.byd.destroyer.camera`
 
 ## Install
 1. Download `BYD-Destroyer-Camera.apk` from [**Releases**](https://github.com/darkfakinaway69/BYD-Destroyer-Camera/releases/latest).
-2. Install it on your BYD head unit (if you have an older `com.google.android.GoogleCamera` build installed, uninstall that one first).
+2. Install it on your BYD head unit (if you have an older BYD Camera build installed, uninstall that one first).
 3. Allow the camera and storage permissions when asked. If you want BYD's edge arrow tab covered, allow **Display over other apps** when prompted.
 
 ## Notes
