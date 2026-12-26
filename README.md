@@ -5,7 +5,7 @@ Apps, [Morphe](https://morphe.software) patches, and tools made to work together
 **Apps**
 - **[BYD Destroyer Assistant](https://github.com/darkfakinaway69/BYD-Destroyer-Assistant)** — A Gemini voice assistant overlay using your own API key, with custom themes (default **Dusty Nebula**), permanent bubble mode, wake word support, and hands-free car & camera control.
 - **[BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services)** — Background service that reads live car data and **integrates climate control into BYD Destroyer Assistant's voice commands**. It also powers **real-time battery, fuel, and range estimates inside the patched Google Maps Automotive** EV/Hybrid planner and Car info live card, plus home screen widgets for car status, tyres, levels, and fuel use.
-- **[BYD Destroyer Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera)** — Pixel Camera-based app for taking photos, Night shots, videos, and time lapses for fun (not intended for continuous dashcam security recording), with HDR, 22 color palettes, and voice control via BYD Destroyer Assistant.
+- **[BYD Destroyer Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera)** — App for taking photos, Night shots, videos, and time lapses for fun (not intended for continuous dashcam security recording), with HDR, 22 color palettes, and voice control via BYD Destroyer Assistant.
 - **[BYD Destroyer Launcher](https://github.com/darkfakinaway69/BYD-Destroyer-Launcher)** — A Material 3 home screen with widgets, a floating dock, and an apps list, with car cards from BYD Destroyer Services.
 
 **Morphe Patches**
@@ -21,14 +21,15 @@ Apps, [Morphe](https://morphe.software) patches, and tools made to work together
 
 # BYD Destroyer Camera
 
-A camera for BYD head units (DiLink 3.0, Android 10), made from Google's Pixel Camera 7.6. It uses the car's dashcam.
-It is called **Camera** on the car. Package: `com.gil.byd.destroyer.camera`. **Private: it contains Google's code, so keep this repository and its APKs private.**
+A camera for BYD head units (DiLink 3.0, Android 10). It uses the car's dashcam.
+It is called **Camera** on the car. Package: `com.gil.byd.destroyer.camera`.
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/darkfakinaway69)
 
 ![Screens](docs/screens.png)
 
 - Photo, Night shot, Video and Time Lapse (5× to 120×)
+- Pause while recording, and a timer of 3 or 10 seconds
 - Better light and colour (HDR), combined photos for less grain, or fast photos
 - Zoom up to 8×, screen light and mirror for selfies
 - Pixel-style buttons sized for a car, for left- or right-hand drive
@@ -38,11 +39,3 @@ It is called **Camera** on the car. Package: `com.gil.byd.destroyer.camera`. **P
 
 Get `BYD-Destroyer-Camera.apk` from **Releases**. It installs beside the old "BYD Camera" (`com.google.android.GoogleCamera`): uninstall that one.
 
-## Build
-
-`bash build.sh pixel-camera.apk`, with Pixel Camera **7.6.008.327100377** (63382220, arm64-v8a, Android 11+) from APKMirror.
-
-## Test
-
-- Car: `test/byd-camera.sh` in ATVTools, option 6.
-- Emulator: `test/START-AUTO-TEST.bat`.
