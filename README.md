@@ -14,6 +14,7 @@ Only tested on a BYD Destroyer 05 (DiLink 3.0, Android 10). I'd like to support 
 - **Picture:** HDR, less grain and zoom up to 8×.
 - **Selfies:** timer, screen light and mirror.
 - **Layout:** for left- and right-hand drive.
+- **Languages:** English, Spanish, Russian, Chinese (Simplified), Portuguese (Brazil), Thai and Indonesian.
 - **By voice:** with [BYD Destroyer Assistant](https://github.com/darkfakinaway69/BYD-Destroyer-Assistant).
 - **Safety:** the reversing camera always comes first.
 
