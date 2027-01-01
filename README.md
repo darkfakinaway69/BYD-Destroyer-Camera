@@ -22,6 +22,7 @@ Only tested on a BYD Destroyer 05 (DiLink 3.0, Android 10). I'd like to support 
 
 1. You need the BYD dashcam, plugged into the car's multimedia box. There is no official mount for it, so you may have to 3D print one.
 2. Download the APK from [Releases](https://github.com/darkfakinaway69/BYD-Destroyer-Camera/releases) and install it. If you still have the old "BYD Camera", uninstall that one.
+3. On BYD, untick the app under **Disable Autostart**. Do this again after every update, or its widgets may stop working.
 
 ## Credits
 
